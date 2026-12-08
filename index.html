@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#FFF4E2">
+    <meta name="description" content="Descubre el menú de Doriloki. Mucho sabor, mucha diversión.">
+
+    <title>Doriloki | ¡Ponte Loki!</title>
+
+    <link rel="icon" href="assets/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ICONOS DECORATIVOS (se reutilizan con <use>) -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-heart" viewBox="0 0 24 24">
+            <path d="M12 21s-7.2-4.5-9.4-9.1C1.1 8.7 3 5 6.7 5c2.2 0 3.6 1.2 4.4 2.5h1.8C13.7 6.2 15.1 5 17.3 5 21 5 22.9 8.7 21.4 11.9 19.2 16.5 12 21 12 21z"/>
+        </symbol>
+        <symbol id="i-spark" viewBox="0 0 24 24">
+            <path d="M12 1.5c.9 6.4 4.1 9.6 10.5 10.5-6.4.9-9.6 4.1-10.5 10.5-.9-6.4-4.1-9.6-10.5-10.5C7.9 11.1 11.1 7.9 12 1.5z"/>
+        </symbol>
+        <symbol id="i-chip" viewBox="0 0 40 40">
+            <path d="M20 4.5c1.3 0 2.2.7 2.9 2l13.4 24.6c1 1.9-.2 4.1-2.4 4.1H6.1c-2.2 0-3.4-2.2-2.4-4.1L17.1 6.5c.7-1.3 1.6-2 2.9-2z" fill="#FF9800"/>
+            <path d="M20 9.5l11.6 21.2H8.4z" fill="#FFB938"/>
+            <circle cx="17" cy="22" r="1.5" fill="#E57A00"/>
+            <circle cx="23.5" cy="26" r="1.5" fill="#E57A00"/>
+            <circle cx="20" cy="16" r="1.3" fill="#E57A00"/>
+            <circle cx="14" cy="28" r="1.3" fill="#E57A00"/>
+        </symbol>
+        <symbol id="i-lime" viewBox="0 0 40 40">
+            <circle cx="20" cy="20" r="18" fill="#7FA530"/>
+            <circle cx="20" cy="20" r="15" fill="#F3F9DC"/>
+            <circle cx="20" cy="20" r="13.2" fill="#B7D76A"/>
+            <path d="M20 20V7M20 20l11.3-6.5M20 20l11.3 6.5M20 20v13M20 20L8.7 26.5M20 20L8.7 13.5" stroke="#F3F9DC" stroke-width="1.6" stroke-linecap="round"/>
+        </symbol>
+    </svg>
+
+
+    <!-- NAVEGACIÓN -->
+    <header class="header">
+        <nav class="navbar container" aria-label="Principal">
+
+            <a href="#inicio" class="brand">
+                <img src="assets/letras.png" alt="Doriloki" width="2172" height="724">
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Abrir menú"
+                aria-controls="navLinks"
+                aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#pagos">Pagos</a></li>
+                <li><a href="#encuesta" class="nav-button">Encuesta</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- BIENVENIDA -->
+        <section class="hero" id="inicio">
+
+            <div class="hero-inner container">
+
+                <div class="hero-copy">
+                    <p class="hero-kicker">
+                        <svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg>
+                        Tu nuevo antojo favorito
+                    </p>
+                    <h1>¡Ponte <span class="h1-accent">Loki!</span></h1>
+                </div>
+
+                <p class="hero-description">Mucho sabor, mucha diversión.</p>
+
+                <div class="hero-art">
+
+                    <!-- Formas orgánicas detrás de la mascota -->
+                    <svg class="blob blob-yellow" viewBox="0 0 200 200" aria-hidden="true">
+                        <path transform="translate(100 100)" d="M47.5-58.9C60.2-46.4 68.4-30.2 71.3-13 74.2 4.2 71.9 22.4 62.6 36.4 53.3 50.4 37.1 60.2 19.6 66.1 2.1 72-16.7 74-33.4 67.6-50.1 61.2-64.7 46.4-71.2 28.9-77.7 11.4-76.1-8.8-68.4-25.6-60.7-42.4-46.9-55.8-31.6-67.4-16.3-79 .5-88.8 16.4-85.7 32.3-82.6 34.8-71.4 47.5-58.9Z"/>
+                    </svg>
+                    <svg class="blob blob-orange" viewBox="0 0 200 200" aria-hidden="true">
+                        <path transform="translate(100 100)" d="M39.9-49.6C52.3-40.9 63.3-28.4 67.1-13.6 70.9 1.2 67.5 18.3 58.4 31.2 49.3 44.1 34.5 52.8 18.5 59.1 2.5 65.4-14.7 69.3-30.6 64.2-46.5 59.1-61.1 45-67.9 28-74.7 11-73.7-8.9-65.6-24.6-57.5-40.3-42.3-51.8-27-59.6-11.7-67.4 3.7-71.5 17.6-68.3 31.5-65.1 27.5-58.3 39.9-49.6Z"/>
+                    </svg>
+
+                    <img src="assets/mascota.png"
+                        alt="Mascota Doriloki"
+                        width="1297" height="1212"
+                        fetchpriority="high">
+
+                    <svg class="float f-chip" aria-hidden="true"><use href="#i-chip"/></svg>
+                    <svg class="float f-lime" aria-hidden="true"><use href="#i-lime"/></svg>
+                    <svg class="float f-heart" aria-hidden="true"><use href="#i-heart"/></svg>
+
+                    <!-- Precio del Doriloki: sticker pegado al vaso de la mascota -->
+                    <a href="#doriloki" class="cup-sticker">
+                        <span>Doriloki</span>
+                        <strong>$2,50</strong>
+                    </a>
+
+                    <!-- Etiqueta colgante del Combo Loki -->
+                    <a href="#combo" class="price-tag">
+                        <span class="price-tag-note">Nuestra recomendación</span>
+                        <span class="price-tag-name">Combo Loki</span>
+                        <strong class="price-tag-price">$3,00</strong>
+                    </a>
+
+                </div>
+
+                <div class="hero-actions">
+                    <a href="#menu" class="button button-dark hero-cta">
+                        Ver menú
+                        <svg class="cta-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MENÚ -->
+        <section class="menu-section container" id="menu">
+
+            <div class="section-heading">
+                <p class="kicker">Nuestro menú</p>
+                <h2>¿Qué se te antoja?</h2>
+                <p>Escoge tu favorito.</p>
+            </div>
+
+            <div class="products">
+
+                <!-- COMBO LOKI (PRIMER PRODUCTO) -->
+                <article class="product combo" id="combo">
+
+                    <span class="combo-ribbon">
+                        <svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg>
+                        Nuestra recomendación
+                    </span>
+
+                    <div class="combo-photos">
+                        <!-- La jamaica va primero en el código para quedar detrás:
+                             así el Doriloki se funde sobre su fondo rosa -->
+                        <div class="combo-tile combo-side">
+                            <img src="assets/jamaica.avif" alt="Agua de jamaica">
+                        </div>
+                        <div class="combo-tile combo-main">
+                            <img src="assets/dorilocos.png" alt="Dorilocos" width="795" height="707">
+                        </div>
+                        <span class="combo-plus" aria-hidden="true">+</span>
+                        <small class="photo-note">Imágenes referenciales</small>
+                    </div>
+
+                    <div class="product-info">
+                        <p class="combo-label">El dúo perfecto</p>
+                        <h3>Combo Loki</h3>
+                        <p>Un Doriloki de tu sabor favorito, con todos sus toppings y un agua de jamaica.</p>
+                    </div>
+
+                    <div class="combo-price">
+                        <span>Todo por</span>
+                        <strong>$3,00</strong>
+                    </div>
+
+                </article>
+
+
+                <!-- DORILOKI -->
+                <article class="product featured" id="doriloki">
+
+                    <div class="product-photo">
+                        <img src="assets/dorilocos.png"
+                            alt="Imagen referencial de dorilocos preparados"
+                            width="795" height="707"
+                            loading="lazy">
+                        <small class="photo-note">Imagen referencial</small>
+                    </div>
+
+                    <div class="product-info">
+                        <div class="product-title">
+                            <h3>Doriloki</h3>
+                            <span class="price">$2,50</span>
+                        </div>
+
+                        <p>Tus Doritos favoritos con una deliciosa combinación de toppings.</p>
+
+                        <div class="flavors" aria-label="Sabores">
+                            <span class="cheese">Mega Queso</span>
+                            <span class="lime">Limón</span>
+                        </div>
+
+                        <p class="included">
+                            <svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg>
+                            ¡Todos los toppings incluidos!
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <!-- JAMAICA -->
+                <article class="product row jamaica">
+
+                    <div class="product-photo">
+                        <img src="assets/jamaica.avif"
+                            alt="Imagen referencial de agua de jamaica"
+                            loading="lazy">
+                    </div>
+
+                    <div class="product-info">
+                        <div class="product-title">
+                            <h3>Agua de jamaica</h3>
+                            <span class="price">$0,50</span>
+                        </div>
+                        <p>Refrescante y deliciosa. La compañía perfecta para tu Doriloki.</p>
+                        <small class="photo-note-inline">Imagen referencial</small>
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <!-- TOPPINGS -->
+            <div class="toppings">
+
+                <svg class="toppings-deco t1" aria-hidden="true"><use href="#i-chip"/></svg>
+                <svg class="toppings-deco t2" aria-hidden="true"><use href="#i-lime"/></svg>
+
+                <div class="toppings-heading">
+                    <h2>¡Todos los toppings incluidos!</h2>
+                    <p>Sin ningún costo adicional.</p>
+                </div>
+
+                <ul class="topping-list">
+                    <li><span class="topping-icon meat" aria-hidden="true">🥩</span>Carne molida</li>
+                    <li><span class="topping-icon avocado" aria-hidden="true">🥑</span>Guacamole</li>
+                    <li><span class="topping-icon corn" aria-hidden="true">🌽</span>Choclo</li>
+                    <li><span class="topping-icon cheese-icon" aria-hidden="true">🧀</span>Queso fresco</li>
+                    <li><span class="topping-icon mayo" aria-hidden="true">🥣</span>Mayonesa</li>
+                </ul>
+
+                <div class="customization">
+                    <h3>A tu manera.</h3>
+                    <p>¿Hay algún topping que no te guste? Pide que lo retiremos al momento de comprar tu Doriloki en nuestro stand.</p>
+                </div>
+
+            </div>
+
+
+            <!-- INFORMACIÓN DE ALERGIAS -->
+            <details class="allergies">
+                <summary>Información sobre alergias e intolerancias</summary>
+                <p>Si tienes alguna alergia o intolerancia alimentaria, informa a nuestro equipo antes de comprar. Nuestros productos pueden contener leche, huevo y otros alérgenos.</p>
+                <p>Podemos retirar toppings, pero no garantizar la ausencia de contacto cruzado.</p>
+            </details>
+
+            <p class="availability">Disponible hasta agotar existencias. Las compras se realizan directamente en nuestro stand.</p>
+
+        </section>
+
+
+        <!-- NOSOTROS -->
+        <section class="about-section container" id="nosotros">
+            <div class="about-card">
+
+                <div class="about-copy">
+                    <p class="kicker">Nuestra historia</p>
+                    <h2>Mucho más que unos nachos.</h2>
+                    <p>Doriloki es un emprendimiento estudiantil que nace de la creatividad, el trabajo en equipo y las ganas de ofrecer algo diferente.</p>
+                    <p>Inspirados en los tradicionales dorilocos mexicanos, combinamos sabores deliciosos en una experiencia divertida y diferente.</p>
+                    <p class="motto">
+                        <svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg>
+                        Una idea Loki, una explosión de sabor.
+                    </p>
+                </div>
+
+                <div class="about-art">
+                    <img src="assets/mascota.png" alt="Mascota oficial de Doriloki" loading="lazy">
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- MÉTODOS DE PAGO -->
+        <section class="payment-section container" id="pagos">
+
+            <div class="section-heading">
+                <p class="kicker">Fácil y rápido</p>
+                <h2>¿Cómo puedes pagar?</h2>
+                <p>Escoge tu método de pago favorito.</p>
+            </div>
+
+            <div class="payment-layout">
+
+                <div class="payment-options">
+
+                    <article class="payment-option">
+                        <div class="pay-icon cash-symbol" aria-hidden="true">$</div>
+                        <div>
+                            <h3>Efectivo</h3>
+                            <p>Directamente en nuestra caja.</p>
+                        </div>
+                    </article>
+
+                    <article class="payment-option">
+                        <div class="pay-icon deuna-symbol" aria-hidden="true">Deuna!</div>
+                        <div>
+                            <h3>Pago con QR</h3>
+                            <p>Escanea el QR disponible en caja.</p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="bank-section">
+
+                    <h3>Transferencia bancaria</h3>
+                    <p class="bank-description">Selecciona tu banco para consultar los datos.</p>
+
+                    <div class="banks">
+
+                        <!-- GUAYAQUIL -->
+                        <details class="bank guayaquil">
+                            <summary>
+                                <span class="bank-dot"></span>
+                                <span>Banco Guayaquil</span>
+                                <span class="chevron" aria-hidden="true"></span>
+                            </summary>
+                            <div class="bank-info">
+                                <dl>
+                                    <div><dt>Titular</dt><dd>Andrea Escalante</dd></div>
+                                    <div><dt>Tipo de cuenta</dt><dd>Ahorros</dd></div>
+                                    <div class="account-row"><dt>Número de cuenta</dt><dd id="guayaquilAccount" class="account">59776856</dd></div>
+                                </dl>
+                                <button class="copy-button" data-copy="guayaquilAccount">Copiar número de cuenta</button>
+                            </div>
+                        </details>
+
+                        <!-- PICHINCHA -->
+                        <details class="bank pichincha">
+                            <summary>
+                                <span class="bank-dot"></span>
+                                <span>Banco Pichincha</span>
+                                <span class="chevron" aria-hidden="true"></span>
+                            </summary>
+                            <div class="bank-info">
+                                <dl>
+                                    <div><dt>Titular</dt><dd>Andrea Escalante</dd></div>
+                                    <div><dt>Tipo de cuenta</dt><dd>Ahorros</dd></div>
+                                    <div class="account-row"><dt>Número de cuenta</dt><dd id="pichinchaAccount" class="account">2214560789</dd></div>
+                                </dl>
+                                <button class="copy-button" data-copy="pichinchaAccount">Copiar número de cuenta</button>
+                            </div>
+                        </details>
+
+                        <!-- PACÍFICO -->
+                        <details class="bank pacifico">
+                            <summary>
+                                <span class="bank-dot"></span>
+                                <span>Banco del Pacífico</span>
+                                <span class="chevron" aria-hidden="true"></span>
+                            </summary>
+                            <div class="bank-info">
+                                <dl>
+                                    <div><dt>Titular</dt><dd>Andrea Escalante</dd></div>
+                                    <div><dt>Tipo de cuenta</dt><dd>Ahorros</dd></div>
+                                    <div class="account-row"><dt>Número de cuenta</dt><dd id="pacificoAccount" class="account">1072902019</dd></div>
+                                </dl>
+                                <button class="copy-button" data-copy="pacificoAccount">Copiar número de cuenta</button>
+                            </div>
+                        </details>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <p class="payment-notice">Muestra tu comprobante de pago al encargado de caja.</p>
+
+        </section>
+
+
+        <!-- ENCUESTA -->
+        <section class="survey-section container" id="encuesta">
+            <div class="survey-card">
+
+                <div class="survey-art">
+                    <img src="assets/mascota.png" alt="" loading="lazy">
+                </div>
+
+                <div class="survey-copy">
+                    <p class="kicker">Tu opinión cuenta</p>
+                    <h2>¿Qué tan Loki fue tu experiencia?</h2>
+                    <p>¿Ya probaste Doriloki? Cuéntanos qué te pareció y ayúdanos a seguir mejorando.</p>
+                    <a href="https://forms.gle/jdSjNbS5Fbgj3QFq7"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="button button-dark">Responder encuesta ↗</a>
+                    <small>¡Solo te tomará un momento!</small>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-inner container">
+
+            <div class="footer-brand">
+                <img src="assets/letras.png" alt="Doriloki" loading="lazy">
+                <p>Mucho sabor, mucha diversión.</p>
+            </div>
+
+            <nav class="footer-links" aria-label="Pie de página">
+                <a href="#menu">Menú</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#pagos">Pagos</a>
+                <a href="#encuesta">Encuesta</a>
+            </nav>
+
+            <div class="footer-info">
+                <p>Emprendimiento estudiantil</p>
+                <p>Quito, Ecuador, 2026</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom container">
+            <p>© 2026 Doriloki.</p>
+            <details class="credits">
+                <summary>Sobre las imágenes</summary>
+                <p>Fotografías referenciales. La presentación real puede variar.</p>
+                <!-- Añadir créditos de las fotografías autorizadas -->
+            </details>
+        </div>
+
+    </footer>
+
+
+    <!-- NAVEGACIÓN INFERIOR MÓVIL -->
+    <nav class="bottom-nav" aria-label="Accesos rápidos">
+
+        <a href="#inicio" data-section="inicio" class="active">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10L12 3L21 10V21H15V14H9V21H3Z"/></svg>
+            <span>Inicio</span>
+        </a>
+
+        <a href="#menu" data-section="menu">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3V9A3 3 0 0 0 10 9V3M7 3V21M19 3C16 6 15 9 15 13H20M20 3V21"/></svg>
+            <span>Menú</span>
+        </a>
+
+        <a href="#pagos" data-section="pagos">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10H21M7 15H11"/></svg>
+            <span>Pagos</span>
+        </a>
+
+        <a href="#encuesta" data-section="encuesta">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11A9 9 0 0 1 12 20H4L6 17A9 9 0 1 1 21 11Z"/><path d="M8 10H16M8 14H13"/></svg>
+            <span>Encuesta</span>
+        </a>
+
+    </nav>
+
+
+    <!-- NOTIFICACIÓN DE COPIADO -->
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+</body>
+</html>
